@@ -1,50 +1,117 @@
-# Olá, eu sou Alexandre 👋
+<!-- ===================== BANNER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Ol%C3%A1%2C%20eu%20sou%20Alexandre%20Senna&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20em%20forma%C3%A7%C3%A3o%20%E2%80%A2%20Python%20%E2%80%A2%20ADS&descAlignY=58&descSize=20" />
+</p>
 
-🎓 Estudante do último semestre de Análise e Desenvolvimento de Sistemas (ADS)
-💻 Me preparando para atuar como desenvolvedor júnior em 2027
-🐍 Estudando Python todos os dias, com foco no que o mercado pede para vagas júnior
-🌱 Aprendendo na prática: construo projetos pequenos, erro, corrijo e evoluo
+<!-- ===================== TEXTO DIGITANDO ===================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Futuro+desenvolvedor+j%C3%BAnior+%F0%9F%9A%80;Apaixonado+por+Python+%F0%9F%90%8D;Construindo+projetos+todos+os+dias+%F0%9F%92%BB" alt="Texto animado" />
+</p>
+
+<!-- ===================== BADGES ===================== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AlexandrreSenna&label=Visitas&color=blueviolet&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Aberto%20a%20vagas%20j%C3%BAnior-brightgreen?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alexandrresenna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ferreiraalexandre996@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🧰 Tecnologias
+## 👨‍💻 Sobre mim
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+```python
+class Dev:
+    nome = "Alexandre Senna"
+    formacao = "Análise e Desenvolvimento de Sistemas (ADS)"
+    foco_atual = ["Python", "Git e GitHub", "Projetos práticos"]
+    objetivo = "Primeira vaga como desenvolvedor júnior"
+    previsao = "Pronto para me candidatar até o fim de janeiro de 2027"
+
+    def lema(self):
+        return "Errar, corrigir, aprender e repetir. 🚀"
+```
 
 ---
 
-## 📚 O que já estudei em Python
+## 🛠️ Minhas tecnologias
 
-- Variáveis, condições e laços (`for` e `while`)
-- Funções
-- Listas e dicionários
-- Controle de versão com Git e GitHub
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,md&theme=dark" />
+</p>
 
-*(em breve: tuplas, arquivos, módulos, testes e SQL)*
+### 🌱 Na minha lista para aprender
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite,flask,docker&theme=dark" />
+</p>
 
 ---
 
 ## 🚀 Projetos
 
-| Projeto | O que faz | Status |
-|---|---|---|
-| [python-semana1](https://github.com/AlexandrreSenna/python-semana1) | Meus primeiros exercícios em Python | ✅ Feito |
-| Gerenciador de Tarefas (terminal) | Programa para adicionar, listar e concluir tarefas direto no terminal | 🔨 Em construção |
+| Projeto | O que faz | Tecnologias | Status |
+|---|---|---|---|
+| 🐍 [python-semana1](https://github.com/AlexandrreSenna/python-semana1) | Meus primeiros exercícios de Python | `Python` `Git` | ✅ Feito |
+| 📝 Gerenciador de Tarefas | Adiciona, lista e conclui tarefas no terminal | `Python` | 🔨 Em construção |
+| 🔮 Próximo projeto | API simples com banco de dados | `Python` `SQL` | 💡 Planejado |
 
 ---
 
-## 🎯 Meus próximos passos
+## 📊 Estatísticas do GitHub
 
-- [ ] Terminar o Gerenciador de Tarefas
-- [ ] Aprender SQL e bancos de dados
-- [ ] Criar uma API simples
-- [ ] Me candidatar a vagas júnior (meta: início de 2027)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlexandrreSenna&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexandrreSenna&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AlexandrreSenna&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📈 Minha atividade
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlexandrreSenna&theme=react-dark&hide_border=true&area=true" />
+</p>
 
 ---
 
-## 📫 Vamos conversar?
+## 🐍 Cobrinha comendo meus commits
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandrresenna/)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferreiraalexandre996@gmail.com)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlexandrreSenna/AlexandrreSenna/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha comendo meus commits" />
+</p>
+
+---
+
+## 🏆 Troféus
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AlexandrreSenna&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
+</p>
+
+---
+
+## 💬 Frase do dia
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
+
+## 🤝 Vamos conversar?
+
+Estou estudando todos os dias e aberto a oportunidades de **vaga júnior** e a trocar ideia com outros devs. Me chama! 😄
+
+<!-- ===================== RODAPÉ ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+</p>
