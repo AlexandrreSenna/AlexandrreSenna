@@ -5,7 +5,7 @@
 
 <!-- ===================== TEXTO DIGITANDO ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Futuro+desenvolvedor+j%C3%BAnior+%F0%9F%9A%80;Apaixonado+por+Python+%F0%9F%90%8D;Construindo+projetos+todos+os+dias+%F0%9F%92%BB" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Futuro+desenvolvedor+j%C3%BAnior+%F0%9F%9A%80;Apaixonado+por+Python+%F0%9F%90%8D;Construindo+projetos+todos+os+dias+%F0%9F%92%BB" alt="Texto animado" />
 </p>
 
 <!-- ===================== BADGES ===================== -->
@@ -75,11 +75,6 @@ class Dev:
   <img src="https://streak-stats.demolab.com/?user=AlexandrreSenna&theme=tokyonight&hide_border=true" />
 </p>
 
-### 📈 Minha atividade
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlexandrreSenna&theme=react-dark&hide_border=true&area=true" />
-</p>
 
 ---
 
@@ -89,12 +84,13 @@ class Dev:
   <img src="https://raw.githubusercontent.com/AlexandrreSenna/AlexandrreSenna/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha comendo meus commits" />
 </p>
 
----
-
-## 🏆 Troféus
+## 🎯 Meu foco agora
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlexandrreSenna&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
+  <img src="https://img.shields.io/badge/Estudando-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Projeto-Gerenciador%20de%20Tarefas-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pr%C3%B3ximo-SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Meta-Vaga%20j%C3%BAnior%20em%202027-brightgreen?style=for-the-badge" />
 </p>
 
 ---
